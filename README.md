@@ -35,5 +35,6 @@
 
 - عنوان الموقع الأساسي حالياً: `https://darazkar.vercel.app/`.
 - لو اتغير الدومين، حدّثه في: `index.html` (canonical و og و twitter و JSON-LD) و `robots.txt` و `sitemap.xml`.
+- اسم الموقع اللي جوجل بيكتبه فوق النتيجة: «دار الأذكار»، من بيانات `WebSite` في JSON-LD داخل `index.html` (أسماء بديلة: «Dar Al-Adhkar» و«darazkar» والدومين آخرها). من غيرها جوجل بيكتب اسم الدومين الأساسي «Vercel».
 - صورة المشاركة على السوشيال: `icons/og-image.png` (1200×630).
 - مفتاح IndexNow (لإبلاغ Bing و Yandex بالتحديثات): `0f947393ad4a2c91c261ad7aff0e022c.txt` في جذر الموقع.
